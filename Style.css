@@ -1,0 +1,113 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+  }
+  
+  .profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+  }
+  
+  .profile h1 {
+    margin-top: 15px;
+    font-size: 26px;
+  }
+  
+  .profile p {
+    color: #777;
+  }
+  
+  /* About, Skills, Contact */
+  section {
+    margin-bottom: 30px;
+  }
+  
+  h2 {
+    margin-bottom: 10px;
+    border-bottom: 2px solid #333;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+  
+  .skill p {
+    margin-bottom: 5px;
+  }
+  
+  .progress {
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 15px;
+  }
+  
+  .bar {
+    height: 10px;
+    background: #2196f3;
+    width: 0;
+    transition: width 1s ease-in-out;
+  }
+  
+  /* Contact List */
+  .contact ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .contact li {
+    padding: 5px 0;
+  }
+  
+  /* Toggle Button */
+  .mode-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #2196f3;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  /* Dark Mode */
+  body.dark-mode {
+    background: #222;
+    color: #f1f1f1;
+  }
+  
+  body.dark-mode .container {
+    background: #333;
+  }
+  
+  body.dark-mode .progress {
+    background: #555;
+  }
+  
